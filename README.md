@@ -59,7 +59,7 @@ messenger-clone/
 ### 1. Clone & install
 
 ```bash
-git clone https://github.com/Myster987/messenger-clone.git
+git clone https://github.com/mikolaj-maciejak/messenger-clone.git
 cd messenger-clone
 pnpm install
 ```
@@ -131,11 +131,11 @@ All scripts are run from the monorepo root with `pnpm run <script>`.
 
 ## Deployment
 
-The production deployment runs on a self-hosted Kubernetes cluster managed with **Flux CD** (See my [homelab](https://github.com/Myster987/homelab/tree/main/manifests/apps/messenger-clone)). Images are built for `linux/amd64` and `linux/arm64` via GitHub Actions and published to the GitHub Container Registry (GHCR).
+The production deployment runs on a self-hosted Kubernetes cluster managed with **Flux CD** (See my [homelab](https://github.com/mikolaj-maciejak/homelab/tree/main/manifests/apps/messenger-clone)). Images are built for `linux/amd64` and `linux/arm64` via GitHub Actions and published to the GitHub Container Registry (GHCR).
 
 ### Kubernetes — Quick reference
 
-Manifests live in [homelab](https://github.com/Myster987/homelab/tree/main/manifests/apps/messenger-clone) and are tracked by Flux. Pushing to `main` triggers a new image build; Flux polls GHCR and rolls out updates automatically.
+Manifests live in [homelab](https://github.com/mikolaj-maciejak/homelab/tree/main/manifests/apps/messenger-clone) and are tracked by Flux. Pushing to `main` triggers a new image build; Flux polls GHCR and rolls out updates automatically.
 
 ---
 
